@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form action="#" method="post">
+    <label>Name:</label>
+    <input type="text" name="name" required minlength="3" maxlength="30"
+           pattern="[A-Za-z ]+" title="Only alphabets are allowed"><br><br>
+ 
+    <label>Email:</label>
+    <input type="email" name="email" required><br><br>
+ 
+    <label>Mobile:</label>
+    <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}"
+           title="Enter a valid 10-digit mobile number"><br><br>
+ 
+    <label>Age:</label>
+    <input type="number" name="age" min="16" max="30" required><br><br>
+ 
+    <label>Date of Birth:</label>
+    <input type="date" name="dob" min="1995-01-01" max="2010-12-31" required><br><br>
+ 
+    <label>Password:</label>
+    <input type="password" name="pass" required minlength="8" maxlength="16"><br><br>
+ 
+    <input type="checkbox" required> I agree to the terms and conditions<br><br>
+ 
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

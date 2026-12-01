@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; font-size: 18px; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: yellow; padding: 6px; }
+    a:focus, button:focus, input:focus, select:focus { outline: 3px solid #ff9800; }
+    nav a { margin-right: 15px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+ 
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#main">Home</a>
+      <a href="#form">Registration</a>
+    </nav>
+  </header>
+ 
+  <main id="main">
+    <img src="images/campus.jpg" alt="Chitkara University campus building with a garden in front" width="400">
+ 
+    <section id="form" aria-labelledby="reg-title">
+      <h2 id="reg-title">Registration</h2>
+      <form action="#" method="post">
+        <label for="n">Full name (required)</label><br>
+        <input type="text" id="n" name="n" required aria-required="true"><br>
+ 
+        <label for="e">Email address</label><br>
+        <input type="email" id="e" name="e" aria-describedby="ehelp"><br>
+        <small id="ehelp">We will only use this to contact you.</small><br>
+ 
+        <fieldset>
+          <legend>Select your branch</legend>
+          <input type="radio" id="cse" name="b" value="cse"><label for="cse">CSE</label>
+          <input type="radio" id="ece" name="b" value="ece"><label for="ece">ECE</label>
+        </fieldset>
+ 
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

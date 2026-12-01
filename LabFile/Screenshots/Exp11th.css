@@ -1,0 +1,5 @@
+body { background-color: #f0f8ff; font-family: Arial, sans-serif; font-size: 16px; }
+h1 { color: #2c3e50; text-align: center; text-decoration: underline; }
+.note { color: rgb(0, 100, 200); font-style: italic; width: 50%; }
+#special { background-color: hsl(50, 100%, 80%); padding: 1em; font-weight: bold; }
+p { line-height: 1.6; letter-spacing: 1px; text-transform: capitalize; }

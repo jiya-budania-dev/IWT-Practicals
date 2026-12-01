@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; }
+    nav { background: #1f3a5f; padding: 12px; }
+    nav a { color: white; margin-right: 20px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { background: white; margin: 20px auto; padding: 20px; width: 70%; border-radius: 8px; }
+    button { background: #1f3a5f; color: white; border: none; padding: 10px 18px; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #2d5a96; }
+    input { padding: 8px; margin: 6px 0; width: 100%; box-sizing: border-box; }
+    #msg { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a><a href="#courses">Courses</a><a href="#feedback">Feedback</a>
+  </nav>
+ 
+  <section id="home">
+    <h2>Welcome to the Student Portal</h2>
+    <p>Check your courses, attendance and give feedback from one place.</p>
+    <button onclick="location.href='#courses'">View Courses</button>
+  </section>
+ 
+  <section id="courses">
+    <h2>My Courses</h2>
+    <ul><li>Structured Programming Concepts</li><li>Introduction to Web Technologies</li><li>Fundamentals of Computer Science</li></ul>
+  </section>
+ 
+  <section id="feedback">
+    <h2>Feedback</h2>
+    <form onsubmit="document.getElementById('msg').innerText='Thank you! Your feedback has been submitted.'; return false;">
+      <label for="fname">Name</label>
+      <input type="text" id="fname" placeholder="Enter your name" required>
+      <label for="fmsg">Message</label>
+      <input type="text" id="fmsg" placeholder="Write your feedback" required>
+      <button type="submit">Submit</button>
+      <p id="msg"></p>
+    </form>
+  </section>
+</body>
+</html>

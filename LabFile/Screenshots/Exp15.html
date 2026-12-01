@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily News</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; font-size: 1rem; }
+    header { background: #222; color: white; text-align: center; padding: 5vh 2vw; }
+    .container { display: flex; flex-wrap: wrap; padding: 2%; }
+    .news { width: 100%; padding: 1em; border-bottom: 1px solid #ccc; }       /* mobile: 1 column */
+    .news h2 { font-size: 1.3rem; }
+ 
+    @media (min-width: 600px) {          /* tablet: 2 columns */
+      .news { width: 50%; }
+      header { background: #004d99; }
+    }
+    @media (min-width: 992px) {          /* desktop: 3 columns */
+      .news { width: 33.33%; }
+      header { background: #006600; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News Portal</h1></header>
+  <div class="container">
+    <div class="news"><h2>Technology</h2><p>New AI tools are changing how students learn.</p></div>
+    <div class="news"><h2>Sports</h2><p>Local team wins the inter-college championship.</p></div>
+    <div class="news"><h2>Education</h2><p>University announces new skill-based courses.</p></div>
+    <div class="news"><h2>Science</h2><p>Researchers develop a low-cost water purifier.</p></div>
+    <div class="news"><h2>Campus</h2><p>Annual fest registrations are now open.</p></div>
+    <div class="news"><h2>Weather</h2><p>Cold wave expected over the weekend.</p></div>
+  </div>
+</body>
+</html>

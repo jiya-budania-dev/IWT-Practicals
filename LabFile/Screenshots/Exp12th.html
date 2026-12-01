@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <style>
+    body { font-family: Verdana, sans-serif; color: #333; }         /* inherited by all */
+    p { color: blue; }                                               /* element selector */
+    .info { color: green; }                                          /* class selector */
+    #name { color: red; font-size: 24px; }                           /* id selector */
+    p#name.info { color: purple; }                                   /* combined selector - highest specificity */
+    div p { background-color: #eef; }                                /* descendant selector */
+    ul > li { list-style-type: square; }                             /* child selector */
+    input[type="text"] { border: 2px solid teal; padding: 5px; }     /* attribute selector */
+    h2, h3 { text-decoration: underline; }                           /* group selector */
+  </style>
+</head>
+<body>
+  <h2>Student Profile</h2>
+  <div>
+    <p id="name" class="info">Jiya</p>
+    <p class="info">Branch: Computer Science &amp; Engineering</p>
+    <p>Semester: 1</p>
+  </div>
+  <h3>Skills</h3>
+  <ul>
+    <li>C Programming</li>
+    <li>HTML &amp; CSS</li>
+  </ul>
+  <input type="text" placeholder="Enter your hobby">
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event</title>
+  <link rel="preload" href="css/style.min.css" as="style">
+  <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+  <h1>Tech Fest 2026</h1>
+ 
+  <!-- Responsive, compressed, lazy-loaded images -->
+  <picture>
+    <source srcset="images/event-small.webp 480w, images/event-large.webp 1200w"
+            sizes="(max-width: 600px) 480px, 1200px" type="image/webp">
+    <img src="images/event-large.jpg" alt="Tech fest stage" width="1200" height="600" loading="lazy">
+  </picture>
+ 
+  <!-- Video loads only when needed -->
+  <video controls preload="none" poster="images/video-poster.webp" width="640">
+    <source src="media/event.mp4" type="video/mp4">
+  </video>
+ 
+  <script src="js/main.js" defer></script>
+</body>
+</html>
